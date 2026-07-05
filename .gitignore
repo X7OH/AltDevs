@@ -45,3 +45,5 @@ azure-functions/
 .tmp/
 temp/
 .cache/
+
+.vercel
