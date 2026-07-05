@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# AI Agent files
+*.md
+.claude/
+.cursor/
+.cursor-cache/
+.gemini/
+
+# Platform-specific backend code
+supabase/functions/
+firebase/functions/
+cloudflare-workers/
+netlify-functions/
+vercel-functions/
+aws-lambda/
+azure-functions/
+
+# Temporary files
+.tmp/
+temp/
+.cache/

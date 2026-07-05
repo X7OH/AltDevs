@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #002a58;
+  --color-primary-container: #004080;
+  --color-secondary: #a33e00;
+  --color-secondary-container: #fe6500;
+  --color-tertiary: #002f40;
+  --color-tertiary-container: #00465f;
+  --color-background: #f3faff;
+  --color-on-background: #021f29;
+  --color-on-primary: #ffffff;
+  --color-on-secondary: #ffffff;
+  --color-on-tertiary: #ffffff;
+  --color-surface: #f3faff;
+  --color-surface-container: #d8f2ff;
+  --color-surface-container-low: #e6f6ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-variant: #cbe7f5;
+  --color-on-surface: #021f29;
+  --color-on-surface-variant: #424750;
+  --color-outline: #737781;
+  --color-outline-variant: #c3c6d2;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+
+  --font-headline: "Hanken Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "JetBrains Mono", monospace;
+
+  --spacing-sm: 12px;
+  --spacing-xs: 4px;
+  --spacing-margin-desktop: 64px;
+  --spacing-lg: 48px;
+  --spacing-md: 24px;
+  --spacing-base: 8px;
+  --spacing-xl: 80px;
+  --spacing-gutter: 24px;
+  --spacing-margin-mobile: 16px;
+}
+
+/* Material Symbols Icon config */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Base Styles */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  color: #021f29;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Card - Minimal style from design rules */
+.card-minimal {
+  background-color: #ffffff;
+  border: 1px solid rgba(84, 110, 122, 0.1);
+  border-radius: 0.5rem;
+  transition: all 0.2s ease-in-out;
+}
+.card-minimal:hover {
+  border-color: #004080;
+  background-color: rgba(79, 195, 247, 0.02);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #004080;
+  color: #ffffff;
+  border-radius: 0.25rem;
+  padding: 12px 24px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-primary:hover {
+  background-color: #002a58;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #004080;
+  border: 2px solid #004080;
+  border-radius: 0.25rem;
+  padding: 10px 22px; /* Adjusted for border thickness */
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-secondary:hover {
+  background-color: rgba(0, 64, 128, 0.05);
+}
+
+.btn-action {
+  background-color: #FF6600;
+  color: #ffffff;
+  border-radius: 0.25rem;
+  padding: 12px 24px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.2s;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+.btn-action:hover {
+  opacity: 0.9;
+}
+
+/* Inputs */
+.input-minimal {
+  border: 1px solid #546E7A;
+  border-radius: 0.25rem;
+  padding: 12px;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.2s;
+  width: 100%;
+  background-color: #ffffff;
+}
+.input-minimal:focus {
+  outline: none;
+  border-color: #4FC3F7;
+  border-width: 2px;
+  padding: 11px; /* Compensate for border width */
+}
+.input-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  color: #546E7A;
+  margin-bottom: 4px;
+  display: block;
+}
+
+/* Headings typography mapping */
+h1 {
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-weight: 700;
+}
+h2, h3 {
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-weight: 600;
+}
