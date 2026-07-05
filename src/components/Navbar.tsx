@@ -16,7 +16,7 @@ export const Navbar: React.FC = () => {
             <img
               alt="AltDevs Logo"
               className="h-10 w-auto"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEU_ZwM1aYBUVjbV4d1GKLocffjDUqasookb-HscAOMjbO-IA0LyAEPiesSbX-AAc_jYSEj5xCqOyYh8efK-w-nTAPrF4GSxhPU8Py5kNDMnFZDI3o5S6Fr7J1PUCX2bWxqxOrtVOJ2SR-p2OmWqnfNQ_rKlZqGelTbTHp_Ii84V20h_FPjnfYlqcgK6xUfk8QtPqoJxnyhjjiZn2aPkw74Qy0JgIQ0fUReuN95B2AEW-GhX8hd66dynvRpqzv5b9P2s0"
+              src="/AltDevsI.png"
             />
             <span className="text-2xl font-bold font-headline text-primary">
               AltDevs
